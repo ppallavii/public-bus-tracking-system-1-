@@ -1,0 +1,7 @@
+
+streamlit
+pandas
+supabase
+folium
+streamlit-folium
+streamlit-autorefresh
